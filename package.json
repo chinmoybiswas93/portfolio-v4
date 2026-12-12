@@ -7,7 +7,7 @@
         "dev": "vite"
     },
     "devDependencies": {
-        "@lhci/cli": "^0.16.1",
+        "@lhci/cli": "^0.17.0",
         "@tailwindcss/vite": "^4.3.5",
         "concurrently": "^10.0.3",
         "laravel-vite-plugin": "^3.1",
